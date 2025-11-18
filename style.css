@@ -1,0 +1,356 @@
+/* General Styling */
+:root {
+    --primary-blue: #007bff; /* A bright, professional blue */
+    --accent-blue: #3498db; /* A slightly lighter blue for accents */
+    --dark-bg: #000000; /* Black background */
+    --light-text: #ffffff; /* White text */
+    --light-gray-text: #f0f0f0; /* Off-white text */
+    --section-bg-dark: #1a1a1a; /* Dark grey for alternating sections */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--light-text);
+    background-color: var(--dark-bg);
+    transition: background-color 0.3s ease;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    color: var(--primary-blue);
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 3em;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2.5em;
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent-blue);
+    display: inline-block;
+    margin: 0 auto 40px auto;
+}
+
+h3 {
+    font-size: 1.8em;
+    color: var(--accent-blue);
+}
+
+p {
+    margin-bottom: 15px;
+    color: var(--light-gray-text);
+}
+
+a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-blue);
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--primary-blue);
+    color: var(--light-text);
+    padding: 12px 25px;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--accent-blue);
+    transform: translateY(-2px);
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Header */
+header {
+    background-color: var(--dark-bg);
+    padding: 20px 0;
+    border-bottom: 1px solid var(--section-bg-dark);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px; /* Adjust as needed */
+    filter: drop-shadow(0 0 5px rgba(0, 123, 255, 0.5)); /* Subtle glow */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    color: var(--light-text);
+    font-weight: 400;
+    font-size: 1.1em;
+}
+
+nav ul li a:hover {
+    color: var(--primary-blue);
+}
+
+.lang-switcher button {
+    background: none;
+    border: 1px solid var(--primary-blue);
+    color: var(--primary-blue);
+    padding: 5px 10px;
+    margin-left: 10px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.lang-switcher button:hover {
+    background-color: var(--primary-blue);
+    color: var(--light-text);
+}
+
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('hero_background.jpg') no-repeat center center/cover;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 80px 0;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6); /* Dark overlay */
+    z-index: 1;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-section h1 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-section h1 strong {
+    color: var(--primary-blue);
+}
+
+/* Sections General */
+section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+section:nth-of-type(odd) {
+    background-color: var(--dark-bg);
+}
+
+section:nth-of-type(even) {
+    background-color: var(--section-bg-dark);
+}
+
+/* Service Grid */
+.service-grid, .portfolio-grid, .why-us-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.service-item, .why-us-item {
+    background-color: var(--dark-bg);
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--accent-blue);
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-item:hover, .why-us-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.2);
+}
+
+.service-item h3, .why-us-item h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Portfolio Section */
+.portfolio-item {
+    background-color: var(--dark-bg);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--section-bg-dark);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 123, 255, 0.2);
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid var(--accent-blue);
+}
+
+.portfolio-item h3 {
+    margin: 20px 20px 10px 20px;
+}
+
+.portfolio-item p {
+    padding: 0 20px 20px 20px;
+    font-size: 0.95em;
+    color: var(--light-gray-text);
+}
+
+.portfolio-link {
+    display: inline-block;
+    margin: 0 20px 20px 20px;
+    padding: 8px 15px;
+    background-color: var(--accent-blue);
+    color: var(--light-text);
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+.portfolio-link:hover {
+    background-color: var(--primary-blue);
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: var(--dark-bg);
+    padding: 80px 0;
+}
+
+.contact-info p {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.contact-info a {
+    font-weight: 700;
+}
+
+/* Footer */
+footer {
+    background-color: var(--section-bg-dark);
+    color: var(--light-gray-text);
+    text-align: center;
+    padding: 30px 0;
+    font-size: 0.9em;
+    border-top: 1px solid var(--dark-bg);
+}
+
+/* RTL Support for Arabic */
+body.rtl {
+    direction: rtl;
+    text-align: right;
+}
+
+body.rtl nav ul li {
+    margin-left: 0;
+    margin-right: 30px;
+}
+
+body.rtl .lang-switcher button {
+    margin-left: 0;
+    margin-right: 10px;
+}
+
+body.rtl h2 {
+    /* To keep the underline centered */
+    margin: 0 auto 40px auto; 
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        margin-top: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 10px 15px;
+    }
+
+    .lang-switcher button {
+        margin: 5px;
+    }
+
+    .hero-section h1 {
+        font-size: 2.5em;
+    }
+
+    h2 {
+        font-size: 2em;
+    }
+
+    h3 {
+        font-size: 1.5em;
+    }
+
+    .service-grid, .portfolio-grid, .why-us-grid {
+        grid-template-columns: 1fr;
+    }
+}

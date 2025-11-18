@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoftCraft - Your Digital Solutions Partner</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="your_logo.png" type="image/png"> 
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="softcraft_logo.png" alt="SoftCraft Logo"> 
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li class="lang-switcher">
+                        <button onclick="switchLanguage('en')">EN</button>
+                        <button onclick="switchLanguage('ar')">AR</button>
+                        <button onclick="switchLanguage('ru')">RU</button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <h1 class="lang-en">SoftCraft: Transforming your business ideas into **powerful digital solutions**.</h1>
+                <h1 class="lang-ar hidden">سوفت كرافت: تحويل أفكار عملك إلى **حلول رقمية قوية**.</h1>
+                <h1 class="lang-ru hidden">SoftCraft: Превращаем ваши бизнес-идеи в **мощные цифровые решения**.</h1>
+                <a href="#contact" class="btn lang-en">Get a Free Consultation</a>
+                <a href="#contact" class="btn lang-ar hidden">احصل على استشارة مجانية</a>
+                <a href="#contact" class="btn lang-ru hidden">Получите бесплатную консультацию</a>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="lang-en">About Us</h2>
+                <h2 class="lang-ar hidden">من نحن؟</h2>
+                <h2 class="lang-ru hidden">О нас</h2>
+                <p class="lang-en">SoftCraft is a dynamic software development company specializing in creating robust, scalable, and user-friendly applications. We partner with businesses to leverage cutting-edge technology, ensuring efficiency, growth, and a superior digital presence. Our commitment is to quality, innovation, and client success.</p>
+                <p class="lang-ar hidden">سوفت كرافت هي شركة تطوير برمجيات ديناميكية متخصصة في إنشاء تطبيقات قوية وقابلة للتطوير وسهلة الاستخدام. نحن نعمل مع الشركات للاستفادة من أحدث التقنيات، مما يضمن الكفاءة والنمو وتواجدًا رقميًا متميزًا. التزامنا هو بالجودة والابتكار ونجاح العميل.</p>
+                <p class="lang-ru hidden">SoftCraft — это динамично развивающаяся компания по разработке программного обеспечения, специализирующаяся на создании надежных, масштабируемых и удобных приложений. Мы сотрудничаем с предприятиями, чтобы использовать передовые технологии, обеспечивая эффективность, рост и превосходное цифровое присутствие. Наше обязательство – это качество, инновации и успех клиента.</p>
+            </div>
+        </section>
+
+        <section id="services" class="services-section">
+            <div class="container">
+                <h2 class="lang-en">Our Core Services</h2>
+                <h2 class="lang-ar hidden">خدماتنا الأساسية</h2>
+                <h2 class="lang-ru hidden">Наши основные услуги</h2>
+                <div class="service-grid">
+                    <div class="service-item">
+                        <h3 class="lang-en">Point of Sale (POS) Systems</h3>
+                        <h3 class="lang-ar hidden">نظم نقاط البيع (POS)</h3>
+                        <h3 class="lang-ru hidden">POS-решения</h3>
+                        <p class="lang-en">Streamline transactions, manage inventory, and gain real-time sales insights with our custom-built POS systems.</p>
+                        <p class="lang-ar hidden">تبسيط المعاملات وإدارة المخزون والحصول على رؤى مبيعات فورية باستخدام أنظمة نقاط البيع المخصصة لدينا.</p>
+                        <p class="lang-ru hidden">Оптимизируйте транзакции, управляйте запасами и получайте информацию о продажах в режиме реального времени с помощью наших индивидуальных POS-систем.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3 class="lang-en">Web Stores & E-commerce Platforms</h3>
+                        <h3 class="lang-ar hidden">المتاجر الإلكترونية ومنصات التجارة الإلكترونية</h3>
+                        <h3 class="lang-ru hidden">Веб-магазины и E-commerce</h3>
+                        <p class="lang-en">Create beautiful, secure, and highly-converting online stores that provide a seamless shopping experience for your customers.</p>
+                        <p class="lang-ar hidden">إنشاء متاجر إلكترونية جذابة، آمنة، وذات معدلات تحويل عالية لتقديم تجربة تسوق سلسة لعملائك.</p>
+                        <p class="lang-ru hidden">Создавайте красивые, безопасные и высококонверсионные интернет-магазины, обеспечивающие удобство покупок для ваших клиентов.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3 class="lang-en">Web & Mobile Applications</h3>
+                        <h3 class="lang-ar hidden">تطوير تطبيقات الويب والجوال</h3>
+                        <h3 class="lang-ru hidden">Разработка приложений</h3>
+                        <p class="lang-en">Custom development of intuitive, high-performance applications for all major web and mobile platforms (iOS & Android).</p>
+                        <p class="lang-ar hidden">تطوير مخصص لتطبيقات الويب والجوال البديهية وعالية الأداء لجميع المنصات الرئيسية (iOS و Android).</p>
+                        <p class="lang-ru hidden">Индивидуальная разработка интуитивно понятных, высокопроизводительных приложений для всех основных веб- и мобильных платформ (iOS и Android).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <h2 class="lang-en">Our Key Projects</h2>
+                <h2 class="lang-ar hidden">مشاريعنا الرئيسية</h2>
+                <h2 class="lang-ru hidden">Наши ключевые проекты</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <img src="project_x_pos.jpg" alt="Project X POS System">
+                        <h3 class="lang-en">Project X: Retail POS System</h3>
+                        <h3 class="lang-ar hidden">المشروع س: نظام نقاط بيع للبيع بالتجزئة</h3>
+                        <h3 class="lang-ru hidden">Проект X: POS-система для розничной торговли</h3>
+                        <p class="lang-en">A custom cloud-based POS solution for a chain of 10+ retail stores. Key Features: Integrated inventory tracking, employee management, and multi-location reporting.</p>
+                        <p class="lang-ar hidden">حل نقاط بيع مخصص قائم على السحابة لسلسلة من أكثر من 10 متاجر تجزئة. الميزات الرئيسية: تتبع المخزون المتكامل، إدارة الموظفين، وتقارير متعددة المواقع.</p>
+                        <p class="lang-ru hidden">Пользовательское облачное POS-решение для сети из более чем 10 розничных магазинов. Ключевые особенности: интегрированный учет запасов, управление сотрудниками и отчетность по нескольким местоположениям.</p>
+                        <a href="#" class="portfolio-link lang-en">View Case Study</a>
+                        <a href="#" class="portfolio-link lang-ar hidden">عرض دراسة الحالة</a>
+                        <a href="#" class="portfolio-link lang-ru hidden">Посмотреть кейс-стади</a>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="project_y_ecommerce.jpg" alt="Project Y E-commerce Store">
+                        <h3 class="lang-en">Project Y: Fashion E-commerce Store</h3>
+                        <h3 class="lang-ar hidden">المشروع ص: متجر أزياء إلكتروني</h3>
+                        <h3 class="lang-ru hidden">Проект Y: Интернет-магазин модной одежды</h3>
+                        <p class="lang-en">A full-featured e-commerce platform, supporting multi-currency payments with an easy-to-use CMS. Key features: advanced filtering system, integration with local and international payment gateways, and fully responsive design.</p>
+                        <p class="lang-ar hidden">منصة تجارة إلكترونية كاملة الميزات، تدعم الدفع متعدد العملات ومزودة بنظام إدارة محتوى سهل الاستخدام. الميزات الرئيسية: نظام فلاتر متقدم، تكامل مع بوابات الدفع المحلية والدولية، وتصميم متجاوب بالكامل.</p>
+                        <p class="lang-ru hidden">Полнофункциональная платформа электронной коммерции, поддерживающая мультивалютные платежи с простой в использовании CMS. Ключевые особенности: расширенная система фильтров, интеграция с местными и международными платежными шлюзами, полностью адаптивный дизайн.</p>
+                        <a href="#" class="portfolio-link lang-en">View Case Study</a>
+                        <a href="#" class="portfolio-link lang-ar hidden">عرض دراسة الحالة</a>
+                        <a href="#" class="portfolio-link lang-ru hidden">Посмотреть кейс-стади</a>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="project_z_fitness.jpg" alt="Project Z Fitness App">
+                        <h3 class="lang-en">Project Z: Fitness Mobile App</h3>
+                        <h3 class="lang-ar hidden">المشروع ع: تطبيق لياقة بدنية</h3>
+                        <h3 class="lang-ru hidden">Проект Z: Мобильное фитнес-приложение</h3>
+                        <p class="lang-en">A cross-platform (iOS/Android) application for tracking workouts and nutrition with social integration. Key features: GPS tracking, workout plans, wearable device integration.</p>
+                        <p class="lang-ar hidden">تطبيق متعدد المنصات (iOS/Android) لتتبع التمارين والتغذية مع التكامل الاجتماعي. الميزات الرئيسية: تتبع GPS، خطط التمارين، تكامل مع الأجهزة القابلة للارتداء.</p>
+                        <p class="lang-ru hidden">Кроссплатформенное (iOS/Android) приложение для отслеживания тренировок и питания с социальной интеграцией. Ключевые особенности: GPS-отслеживание, планы тренировок, интеграция с носимыми устройствами.</p>
+                        <a href="#" class="portfolio-link lang-en">View Case Study</a>
+                        <a href="#" class="portfolio-link lang-ar hidden">عرض دراسة الحالة</a>
+                        <a href="#" class="portfolio-link lang-ru hidden">Посмотреть кейс-стади</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="why-us" class="why-us-section">
+            <div class="container">
+                <h2 class="lang-en">Why Choose SoftCraft?</h2>
+                <h2 class="lang-ar hidden">لماذا تختار سوفت كرافت؟</h2>
+                <h2 class="lang-ru hidden">Почему выбирают SoftCraft?</h2>
+                <div class="why-us-grid">
+                    <div class="why-us-item">
+                        <h3 class="lang-en">Expert Team</h3>
+                        <h3 class="lang-ar hidden">فريق من الخبراء</h3>
+                        <h3 class="lang-ru hidden">Команда экспертов</h3>
+                        <p class="lang-en">Dedicated developers with expertise across multiple tech stacks.</p>
+                        <p class="lang-ar hidden">مطورون متخصصون يتمتعون بخبرة واسعة في مكدسات تقنية متعددة.</p>
+                        <p class="lang-ru hidden">Опытные разработчики, специализирующиеся на различных технологических стеках.</p>
+                    </div>
+                    <div class="why-us-item">
+                        <h3 class="lang-en">Custom Approach</h3>
+                        <h3 class="lang-ar hidden">نهج مخصص</h3>
+                        <h3 class="lang-ru hidden">Индивидуальный подход</h3>
+                        <p class="lang-en">Solutions tailored precisely to your business requirements.</p>
+                        <p class="lang-ar hidden">حلول مصممة بدقة لتلبية متطلبات عملك.</p>
+                        <p class="lang-ru hidden">Решения, разработанные точно в соответствии с требованиями вашего бизнеса.</p>
+                    </div>
+                    <div class="why-us-item">
+                        <h3 class="lang-en">End-to-End Service</h3>
+                        <h3 class="lang-ar hidden">خدمة شاملة</h3>
+                        <h3 class="lang-ru hidden">Комплексное обслуживание</h3>
+                        <p class="lang-en">From concept and design to deployment and ongoing support.</p>
+                        <p class="lang-ar hidden">من المفهوم والتصميم إلى التنفيذ والدعم المستمر.</p>
+                        <p class="lang-ru hidden">От концепции и дизайна до внедрения и постоянной поддержки.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="lang-en">Ready to Craft Your Next Software Solution?</h2>
+                <h2 class="lang-ar hidden">هل أنت مستعد لإنشاء حل برمجياتك التالي؟</h2>
+                <h2 class="lang-ru hidden">Готовы создать свое следующее программное решение?</h2>
+                <p class="lang-en">Get in Touch Today!</p>
+                <p class="lang-ar hidden">تواصل معنا اليوم!</p>
+                <p class="lang-ru hidden">Свяжитесь с нами сегодня!</p>
+                <div class="contact-info">
+                    <p>Email: <a href="mailto:info@softcraft.com">info@softcraft.com</a></p>
+                    <p>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                    <p class="lang-en">Location: Global | Your City, Country</p>
+                    <p class="lang-ar hidden">الموقع: عالمي | مدينتك، دولتك</p>
+                    <p class="lang-ru hidden">Местоположение: Глобально | Ваш город, страна</p>
+                </div>
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> SoftCraft. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Language switching logic
+        function switchLanguage(lang) {
+            document.querySelectorAll('.lang-en, .lang-ar, .lang-ru').forEach(el => {
+                el.classList.add('hidden');
+            });
+            document.querySelectorAll(`.lang-${lang}`).forEach(el => {
+                el.classList.remove('hidden');
+            });
+            // Update navigation links if necessary (for right-to-left layout)
+            if (lang === 'ar') {
+                document.body.classList.add('rtl');
+            } else {
+                document.body.classList.remove('rtl');
+            }
+        }
+
+        // Initialize with English
+        document.addEventListener('DOMContentLoaded', () => {
+            switchLanguage('en'); 
+        });
+    </script>
+</body>
+</html>
